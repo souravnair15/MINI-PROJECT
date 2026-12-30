@@ -43,6 +43,21 @@ Choose **4** for division and enter `9` followed by `4`. The result is `2.25`. I
 
 [Read the code](calculator) · [All four operations](https://github.com/souravnair15/calculator#run)
 
+<details>
+<summary>Watch a sample calculation</summary>
+
+![Calculator session dividing 9 by 4 to get 2.25](./calculator-demo.gif)
+
+</details>
+
+## Run the tests
+
+```bash
+python -m unittest -v
+```
+
+The tests start each script in a fresh process, enter sample answers and check its output. They cover contact search and edits, task renumbering, invalid choices and division by zero.
+
 ---
 
 Contacts and tasks last for the current session. The calculator performs one calculation per run.
