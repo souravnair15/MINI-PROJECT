@@ -21,3 +21,5 @@ jobs:
           python-version: ${{ matrix.python }}
       - name: Run offline tests
         run: python -m unittest -v
+      - name: Exercise the desktop window with a virtual display
+        run: xvfb-run -a python desktop_smoke.py
